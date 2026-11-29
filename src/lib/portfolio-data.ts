@@ -64,7 +64,7 @@ export const EXPERIENCE = [
   {
     company: "Plana",
     role: "WordPress Developer",
-    period: "November 2025 – Present",
+    period: "November 2025 – October 2026",
     url: "https://plana365.com/",
     description:
       "Working on WordPress website development and front-end implementation, contributing to website customization, responsive layouts, and improving website functionality and user experience.",
