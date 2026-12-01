@@ -149,6 +149,22 @@ export function Projects() {
                     <p className="mt-1 font-mono text-xs text-muted-foreground">
                       {projectHost(p.url)}
                     </p>
+
+                    <Chip className="mt-3">{p.category}</Chip>
+
+                    {p.description && (
+                      <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                        {p.description}
+                      </p>
+                    )}
+
+                    {p.tech && (
+                      <div className="mt-3 flex flex-wrap gap-2">
+                        {p.tech.map((technology) => (
+                          <Chip key={technology}>{technology}</Chip>
+                        ))}
+                      </div>
+                    )}
                   </div>
                 </button>
 

@@ -185,6 +185,17 @@ export const PROJECTS: Project[] = [
     role: "Front-End Developer",
     image: img("BandarHoldings.jpeg"),
   },
+  {
+    name: "SATA Engineering Consultancy",
+    url: "https://sata-sigma.vercel.app/",
+    category: "Custom-Coded",
+    // description:
+      // "Developed a modern, responsive corporate website for an engineering consultancy using Next.js and React, featuring bilingual Arabic and English interfaces.",
+    tech: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Next-intl"],
+    role: "Front-End Developer",
+    image: img("SATA.jpg"),
+  },
+  
   ...WEBSITES.map(([name, url, file]) => ({
     name,
     url,
